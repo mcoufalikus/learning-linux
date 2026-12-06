@@ -53,7 +53,7 @@ done
 elif [ "$1" = "3" ]; then
 
 
-# Два процесса конкурируют за CPU, разные nice, 5 секунд работы
+# Два процесса конкурируют за одно ядро CPU, разные nice, 10 секунд работы
 
 taskset -c 0 nice -n 0  bash -c 'while :; do echo x|md5sum>/dev/null; done' & pid1=$!
 taskset -c 0 nice -n 10 bash -c 'while :; do echo x|md5sum>/dev/null; done' & pid2=$!
