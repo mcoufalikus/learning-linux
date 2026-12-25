@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    image: coufal/customnginx:latest
+    container_name: custom-nginx
+    ports:
+      - "8080:80"
+    restart: unless-stopped
