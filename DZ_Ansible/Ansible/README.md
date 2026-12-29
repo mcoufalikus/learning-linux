@@ -6,8 +6,7 @@ ansible-playbook nginx.yml
 
 поменял в вагрант файле IP на 192.168.56.150, с адресом старым жиртуалбокс не хотел сеть видеть. добавил в плейбук таск на изменение днс адреса не те которые у меня работают.
 
-
-'''
+```
 cou@cou-PC:~/Ansible$ vagrant reload
 ==> nginx: Attempting graceful shutdown of VM...
 ==> nginx: Checking if box 'generic/ubuntu2204' version '4.3.12' is up to date...
@@ -105,4 +104,4 @@ Commercial support is available at
 </body>
 </html>
 
-'''
+```
